@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="ASSETS/banner.png" alt="Games Oceans Banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/gamesoceans/gamesoceans/main/ASSETS/banner.png" alt="Games Oceans Banner" width="100%" />
 </div>
 
 # Welcome to Games Oceans 🌊
@@ -18,27 +18,27 @@ We are building towards a future defined by these five pillars. While we are jus
   <table>
     <tr>
       <td align="center" width="20%">
-        <img src="ASSETS/icons/indie_studio.svg" width="40" /><br>
+        <img src="https://raw.githubusercontent.com/gamesoceans/gamesoceans/main/ASSETS/icons/indie_studio.svg" width="40" /><br>
         <b>THE STUDIO</b><br>
         <sub>India's best game dev studio, creating original, high-quality titles.</sub>
       </td>
       <td align="center" width="20%">
-        <img src="ASSETS/icons/community.svg" width="40" /><br>
+        <img src="https://raw.githubusercontent.com/gamesoceans/gamesoceans/main/ASSETS/icons/community.svg" width="40" /><br>
         <b>THE COMMUNITY</b><br>
         <sub>The largest, most supportive hub for Indian gamers and creators.</sub>
       </td>
       <td align="center" width="20%">
-        <img src="ASSETS/icons/gaming_media.svg" width="40" /><br>
+        <img src="https://raw.githubusercontent.com/gamesoceans/gamesoceans/main/ASSETS/icons/gaming_media.svg" width="40" /><br>
         <b>THE MEDIA</b><br>
         <sub>Top-tier blogs, articles, and insights on the gaming industry.</sub>
       </td>
       <td align="center" width="20%">
-        <img src="ASSETS/icons/open_source.svg" width="40" /><br>
+        <img src="https://raw.githubusercontent.com/gamesoceans/gamesoceans/main/ASSETS/icons/open_source.svg" width="40" /><br>
         <b>OPEN SOURCE</b><br>
         <sub>Sharing our tools, knowledge, and code with the world.</sub>
       </td>
       <td align="center" width="20%">
-        <img src="ASSETS/icons/developer_tools.svg" width="40" /><br>
+        <img src="https://raw.githubusercontent.com/gamesoceans/gamesoceans/main/ASSETS/icons/developer_tools.svg" width="40" /><br>
         <b>THE PLATFORM</b><br>
         <sub>Future tools and SDKs to empower the next generation of devs.</sub>
       </td>
